@@ -28,13 +28,13 @@ defined('MOODLE_INTERNAL') || die();
 
 /** @var stdClass $plugin */
 $plugin->component = 'block_muprogmyoverview';
-$plugin->version = 2026112553;
+$plugin->version = 2026120553;
 $plugin->requires = 2024100700;
 $plugin->supported = [503, 503];
 
-$plugin->release = 'v5.3.1.00';
+$plugin->release = 'v5.3.2.00';
 
 $plugin->dependencies = [
-    'tool_mulib' => 2026112553,
-    'tool_muprog' => 2026112553,
+    'tool_mulib' => 2026120553,
+    'tool_muprog' => 2026120553,
 ];
