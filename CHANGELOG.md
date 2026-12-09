@@ -20,3 +20,4 @@ The format of this change log follows the advice given at [Keep a CHANGELOG](htt
 
 - _block_muprogmyoverview_get_active_programs_ web service failed when _showdescription_ parameter was omitted
 - favourite programs created before the move to system context could not be removed
+- privacy provider did not declare all user preferences
