@@ -163,7 +163,7 @@ class main implements renderable, templatable {
         if ($sort) {
             $this->sort = $sort;
         } else {
-            $this->sort = BLOCK_MUPROGMYOVERVIEW_SORTING_DUEDATE;
+            $this->sort = BLOCK_MUPROGMYOVERVIEW_SORTING_TITLE;
         }
 
         // Check and remember the given view.

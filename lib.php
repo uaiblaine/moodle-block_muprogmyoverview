@@ -92,7 +92,7 @@ function block_muprogmyoverview_user_preferences(): array {
 
     $preferences['block_muprogmyoverview_user_sort_preference'] = [
         'null' => NULL_NOT_ALLOWED,
-        'default' => BLOCK_MUPROGMYOVERVIEW_SORTING_DUEDATE,
+        'default' => BLOCK_MUPROGMYOVERVIEW_SORTING_TITLE,
         'type' => PARAM_ALPHA,
         'choices' => [
             BLOCK_MUPROGMYOVERVIEW_SORTING_TITLE,
