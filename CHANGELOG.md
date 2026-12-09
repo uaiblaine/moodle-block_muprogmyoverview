@@ -18,6 +18,9 @@ The format of this change log follows the advice given at [Keep a CHANGELOG](htt
 
 ### Fixed
 
+- Management link was not available to users with program management access only in tenant categories
+- programs starting or ending exactly at the current time were not listed in any group
+- default sorting did not match the default user preference
 - _block_muprogmyoverview_get_active_programs_ web service failed when _showdescription_ parameter was omitted
 - favourite programs created before the move to system context could not be removed
 - privacy provider did not declare all user preferences

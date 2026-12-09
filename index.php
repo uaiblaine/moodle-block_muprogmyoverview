@@ -57,8 +57,8 @@ $PAGE->set_title($title);
 $PAGE->set_heading($title);
 
 $actions = new \tool_mulib\output\header_actions(get_string('actions'));
-if (has_capability('tool/muprog:view', $context)) {
-    $url = new url('/admin/tool/muprog/management/index.php');
+$url = \tool_muprog\local\management::get_management_url();
+if ($url) {
     $actions->get_dropdown()->add_item(get_string('management', 'tool_muprog'), $url, new \core\output\pix_icon('i/menubars', ''));
 }
 
