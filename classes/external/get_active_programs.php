@@ -183,7 +183,7 @@ final class get_active_programs extends external_api {
         if ($classification === 'past') {
             $sql = $sql->replace_comment(
                 'classificationwhere',
-                "AND (a.timeend < $now OR a.timecompleted IS NOT NULL)"
+                "AND (a.timeend <= $now OR a.timecompleted IS NOT NULL)"
             );
         } else if ($classification === 'future') {
             $sql = $sql->replace_comment(
@@ -193,7 +193,7 @@ final class get_active_programs extends external_api {
         } else if ($classification === 'inprogress') {
             $sql = $sql->replace_comment(
                 'classificationwhere',
-                "AND a.timestart < $now AND (a.timeend IS NULL OR a.timeend > $now) AND a.timecompleted IS NULL"
+                "AND a.timestart <= $now AND (a.timeend IS NULL OR a.timeend > $now) AND a.timecompleted IS NULL"
             );
         } else if ($classification === 'favourites') {
             $sql = $sql->replace_comment(

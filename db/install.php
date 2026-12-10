@@ -28,5 +28,5 @@
  * Installation code for the muprogmyoverview block.
  */
 function xmldb_block_muprogmyoverview_install(): void {
-    // NOTE: do add the block here because it would cause problems in broken block_timeline upgrade via install.php.
+    // NOTE: do not add the block here because it would cause problems in broken block_timeline upgrade via install.php.
 }

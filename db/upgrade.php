@@ -49,5 +49,13 @@ function xmldb_block_muprogmyoverview_upgrade($oldversion) {
         upgrade_plugin_savepoint(true, 2026111853, 'block', 'muprogmyoverview');
     }
 
+    if ($oldversion < 2026120653) {
+        // Fix the 2026022045.02 step, favourites are stored with tool_muprog component.
+        require_once(__DIR__ . '/upgradelib.php');
+        block_muprogmyoverview_upgrade_favourites();
+
+        upgrade_plugin_savepoint(true, 2026120653, 'block', 'muprogmyoverview');
+    }
+
     return true;
 }

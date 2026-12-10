@@ -55,6 +55,14 @@ class provider implements \core_privacy\local\metadata\provider, user_preference
             'block_muprogmyoverview_user_paging_preference',
             'privacy:metadata:overviewpagingpreference'
         );
+        $collection->add_user_preference(
+            'block_muprogmyoverview_hidden_program',
+            'privacy:metadata:overviewhiddenprogrampreference'
+        );
+        $collection->add_user_preference(
+            'block_muprogmyoverview_lastcleanup',
+            'privacy:metadata:overviewlastcleanuppreference'
+        );
         return $collection;
     }
     /**
@@ -115,6 +123,16 @@ class provider implements \core_privacy\local\metadata\provider, user_preference
                 'block_muprogmyoverview_user_paging_preference',
                 $preference,
                 get_string('privacy:metadata:overviewpagingpreference', 'block_muprogmyoverview')
+            );
+        }
+
+        $preference = get_user_preferences('block_muprogmyoverview_lastcleanup', null, $userid);
+        if (isset($preference)) {
+            writer::export_user_preference(
+                'block_muprogmyoverview',
+                'block_muprogmyoverview_lastcleanup',
+                \core_privacy\local\request\transform::datetime($preference),
+                get_string('privacy:metadata:overviewlastcleanuppreference', 'block_muprogmyoverview')
             );
         }
     }
